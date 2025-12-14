@@ -10,7 +10,7 @@ As I write I received the T-Decks two days ago and was dismayed to find no easil
 
 I have paid to unlock one of my devices but as yet, have not received the unlock code. I believe these should zoom between OSM levels 5 and 14.
 
-They are created in the OpenTopo style, my primary interest is SAR.
+They are created in the OpenTopo style, my primary interest is SAR in South Africa.
 
 Gary
 
