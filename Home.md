@@ -11,8 +11,6 @@ If they break your machine it’s not my fault!
 
 T-Decks use 256 x 256 .PNG slippy tiles to generate maps and for free on the Ripple app you can zoom to level 8, which is ok but not great.
 
-You could always renumber the folders if you wanted the zoomed in versions. The ultra version of the Ripple app does unlock other features though, sending positions for one.
-
 As I write I received the T-Decks two days ago and was dismayed to find no easily available maps so I made my own.
 
 I have paid to unlock one of my devices but as yet, have not received the unlock code. I believe these should zoom between OSM levels 5 and 14.
