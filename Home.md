@@ -12,7 +12,15 @@ As I write I received the T-Decks two days ago and was dismayed to find no easil
 
 I have paid to unlock one of my devices but as yet, have not received the unlock code. I believe these should zoom between OSM levels 5 and 14.
 
-They are created in the OpenTopo style, my primary interest is SAR in South Africa.
+They are created in the OpenTopo style, my primary interest is SAR in South Africa. At the moment there are very few Meshcore users in South Africa, I will make base map sets for the areas those folks are.
+
+The maps are on a Google drive and come ready to go.
+
+To install the maps simply create a folder on a microSD card 
+
+for Meshcore name it /tiles
+
+See the Meshtastic wiki for the latest method. These files should work though.
 
 Gary
 
